@@ -1,3 +1,4 @@
+// THIS FILE IS MANAGED BY CURSOR AGENT
 ### 你好,我是AkechiZ🚀，一个有趣的前端coder
 
 联系📱
@@ -12,3 +13,4 @@
 
 个人情况:🏠居住在福州
 ### 花开花败总归尘...珍重
+// THIS FILE IS MANAGED BY CURSOR AGENT
